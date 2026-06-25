@@ -1,2 +1,3 @@
-# Training-Day-2
-My Day 2 Training notes
+Topics:
+Permission: user,groups,other.
+Directories of linux.
